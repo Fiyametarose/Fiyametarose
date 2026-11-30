@@ -139,7 +139,8 @@ responsive navigation, and chatbot integration.
 A native mood-tracking and journaling app with drafts, search, date/mood
 filters, editing, and deletion. Entries use local Room storage; Android backup
 and device transfer are disabled. **Technology:** Java, Android SDK, AndroidX,
-Room, and Gradle.
+Room, and Gradle. [Download the unsigned debug APK](https://github.com/Fiyametarose/Mood-Journal-Android/releases/download/v1.0.0-debug/app-debug.apk)
+(development build only; not a signed production release).
 
 ### [ShopHub](https://github.com/Fiyametarose/ShopHub) — multi-vendor e-commerce demo
 
