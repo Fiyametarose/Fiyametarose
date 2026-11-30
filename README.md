@@ -63,7 +63,12 @@ uses a stratified 80/20 split; XGBoost is used when available, with
 Random-Forest fallback, and feature explanations use SHAP or a documented
 importance-based fallback. The generated risk tiers are derived from
 illustrative rules, so its evaluation is synthetic-only and not clinical
-evidence. Optional local ChromaDB retrieval supports document exploration.
+evidence. The reproducible 1,500-row run measured 93.67% accuracy and 0.9055
+macro-F1 on 300 held-out synthetic rows; these scores measure recovery of the
+generated rules, not clinical outcomes. The
+[evaluation report and chart](https://github.com/Fiyametarose/MotherCare-AI/tree/main/docs)
+are in the repository. Optional local ChromaDB retrieval supports document
+exploration.
 
 ### [English–Amharic NMT](https://github.com/Fiyametarose/English-Amharic-NMT)
 
@@ -71,8 +76,12 @@ I explored an English-to-Amharic sequence-to-sequence experiment using
 Helsinki-NLP's Marian model and its `>>amh<<` target prefix. The published
 scaffold specifies deterministic source-grouped train/validation/test splits,
 validation-loss checkpoint selection, and held-out SacreBLEU evaluation. The
-referenced corpus is unavailable and its license could not be verified, so no
-corpus, trained weights, or BLEU score is claimed.
+recovered corpus remains local while its provenance, license, and translation
+alignment are reviewed; no training result is claimed.
+
+Related language-learning project: [LinguaFusion](https://github.com/yanetniguse/LinguaFusion)
+combines machine-learning-driven translation with interactive lessons and
+chatbot practice.
 
 ### [Voice Intent Assistant](https://github.com/Fiyametarose/Voice-Intent-Assistant)
 
