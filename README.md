@@ -21,7 +21,7 @@ FastAPI, Django, PostgreSQL, SQLAlchemy, PyTorch, Hugging Face Transformers,
 scikit-learn, XGBoost, TensorFlow/Keras, SHAP, pandas, NumPy, ChromaDB/RAG,
 pytest, and GitHub Actions.
 
-## Selected project contributions
+## AI & Research Projects
 
 ### [FarmSra AI](https://github.com/Fiyametarose/FarmSra-AI) — crop-health decision support
 
@@ -83,21 +83,44 @@ class labels and a local response map; microphone transcription is an explicit
 opt-in because it sends audio to Google's speech service. No confidential
 internship information, model weights, or dataset are included.
 
-## FarmBuddy research collaboration
+### FarmBuddy research collaboration
 
 My collaborative contribution to FarmBuddy was acknowledged in the ACM ICDA
 2025 paper [*Quantifying Climate Change Effects on Crop Yield Using Machine
 Learning: A Case Study with FarmBuddy*](https://doi.org/10.1145/3772726.3772853).
 This is acknowledgment credit, not a claim of paper authorship. The original
 [FarmBuddy repository](https://github.com/yanetniguse/agristreamlit) describes
-crop recommendation from soil and environmental inputs; the cited paper
-concerns climate-aware crop-yield prediction, a separate task. Its README
-describes OLS, Random Forest and XGBoost models, climate-feature engineering,
-and RMSE/MAE/R² evaluation. No numerical yield result is claimed here.
+crop recommendation from soil and environmental inputs. The earlier
+[AgriGenius implementation](https://github.com/yanetniguse/AgriGenius_org) is
+a related implementation of the same collaboration, not a separate
+independent project. The cited paper concerns climate-aware crop-yield
+prediction, a separate task. Its README describes OLS, Random Forest and
+XGBoost models, climate-feature engineering, and RMSE/MAE/R² evaluation. No
+numerical yield result is claimed here.
 
 Crop recommendation is a multiclass classification task; crop-yield
 prediction is a distinct regression task. Neither result should be confused
 with FarmSra's crop-disease image-classification metadata above.
+
+## Software Engineering Projects
+
+### [Rose & Roots Restaurant](https://github.com/Fiyametarose/rose-roots-restaurant) — collaborative, under development
+
+A restaurant management and self-ordering system built collaboratively.
+**Technology:** Java 21, JavaFX, Spring Boot, PostgreSQL, REST APIs, Gradle,
+and Flyway. The project is currently under development.
+
+### [USIU Lost and Found](https://github.com/Mkara-21/Usiu_LostAndFoundWebsite) — collaborative campus application
+
+A Flask and SQLite campus lost-and-found system. My contributions, merged in
+[PR #12](https://github.com/Mkara-21/Usiu_LostAndFoundWebsite/pull/12),
+include item reporting and search, ownership claims, authentication, safe
+image uploads, application integration, and testing.
+
+### [Recipe Website](https://github.com/Fiyametarose/recipie_project) — earlier frontend project
+
+An earlier HTML, CSS, and JavaScript project featuring recipe pages,
+responsive navigation, and chatbot integration.
 
 ## Portfolio
 
