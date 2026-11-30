@@ -75,9 +75,12 @@ exploration.
 I explored an English-to-Amharic sequence-to-sequence experiment using
 Helsinki-NLP's Marian model and its `>>amh<<` target prefix. The published
 scaffold specifies deterministic source-grouped train/validation/test splits,
-validation-loss checkpoint selection, and held-out SacreBLEU evaluation. The
-recovered corpus remains local while its provenance, license, and translation
-alignment are reviewed; no training result is claimed.
+validation-loss checkpoint selection, and held-out SacreBLEU evaluation. It
+includes the 2,030-pair HornMT English–Amharic corpus under CC BY 4.0
+([dataset attribution](https://github.com/Fiyametarose/English-Amharic-NMT/tree/main/datasets)).
+The recovered historical CSV remains separate and local; any reported score
+will be an internal source-grouped holdout, not an independent HornMT
+benchmark result. No training result is claimed.
 
 Related language-learning project: [LinguaFusion](https://github.com/yanetniguse/LinguaFusion)
 combines machine-learning-driven translation with interactive lessons and
