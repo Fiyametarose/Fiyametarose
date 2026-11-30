@@ -134,6 +134,15 @@ image uploads, application integration, and testing.
 An earlier HTML, CSS, and JavaScript project featuring recipe pages,
 responsive navigation, and chatbot integration.
 
+### [WordPress QA Testing](https://github.com/Fiyametarose/WordPress-QA-Testing) — collaborative case study
+
+An April 2025 SWE3050 report documents 13 WordPress QA test cases using
+Selenium/Python, PHPUnit/PHP, Docker/MySQL, WPScan, and manual responsive and
+cross-browser checks. The original scripts and runnable environment were not
+recovered, and the report's results are inconsistent and unreproduced.
+Security observations are unverified, not confirmed vulnerabilities;
+collaborator names are omitted from the public copy.
+
 ## Portfolio
 
 Visit the [personal portfolio website](https://fiyametarose.github.io/portfolio/)
