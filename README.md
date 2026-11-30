@@ -23,52 +23,81 @@ pytest, and GitHub Actions.
 
 ## Selected project contributions
 
-### [FarmSra AI](https://github.com/Fiyametarose/FarmSra-AI) — featured collaborative project
+### [FarmSra AI](https://github.com/Fiyametarose/FarmSra-AI) — crop-health decision support
 
-An East African agricultural decision-support prototype combining
-crop-specific MobileNetV2 image classification, weather context, multilingual
-guidance, evidence-linked retrieval, and farmer-authorized expert consultation.
-The existing repository documents model/data boundaries and research
-limitations; this portfolio links to it without changing its code. Its
-metadata-reported model scores are not independent field-performance results.
+I developed this Django prototype to connect crop-leaf image assessment with
+case history, local weather context, multilingual guidance, evidence-linked
+retrieval, follow-up, and farmer-authorized expert consultation. It integrates
+three MobileNetV2/Keras classifiers for 224 × 224 RGB images.
+
+The project README documents these held-out accuracies in model-export
+metadata:
+
+| Crop | Classes | Accuracy in model metadata |
+| --- | ---: | ---: |
+| Tomato | 10 | 93.59% |
+| Potato | 3 | 98.15% |
+| Maize | 4 | 96.35% |
+
+These are reported metadata values, not results independently reproduced for
+this portfolio or evidence of field performance, calibration, disease severity,
+or treatment effectiveness. The separately distributed model weights are not
+included in the repository.
 
 ### [SENTINEL](https://github.com/Fiyametarose/SENTINEL-Outbreak-Prediction)
 
-**My contribution:** strengthened FastAPI authentication and role checks,
-request validation, and model-availability handling; added regression tests
-and deployment documentation. The prototype combines a 132-feature
-Random-Forest inference adapter with optional Prophet forecasts and
-illustrative alert rules. Unverified model artifacts and datasets are excluded.
+I developed a county-oriented disease-surveillance prototype that connects
+symptom-based classification (132 symptom features and 44 disease classes)
+with monthly forecasting, rule-based outbreak alerts, and resource-planning
+heuristics. The API uses FastAPI and PostgreSQL/SQLAlchemy, with an optional
+Prophet forecasting path. Model artifacts and source data are not included;
+the prototype has no reproducible predictive-performance result and is not a
+clinical service.
 
 ### [MotherCare AI](https://github.com/Fiyametarose/MotherCare-AI)
 
-**My contribution:** kept modeling synthetic-only, added held-out evaluation
-and tests, removed clinical-threshold overrides and automatic risk-driven
-follow-up, and made notifications opt-in with privacy-minimized logs. The
-prototype uses XGBoost/Random-Forest classification, SHAP-style explanations,
-and optional local ChromaDB retrieval. It is not for clinical use.
+I developed a maternal-vitals research prototype with engineered features
+including pulse pressure and mean arterial pressure, a synthetic-data
+classification experiment, and an interface for exploring results. Training
+uses a stratified 80/20 split; XGBoost is used when available, with
+Random-Forest fallback, and feature explanations use SHAP or a documented
+importance-based fallback. The generated risk tiers are derived from
+illustrative rules, so its evaluation is synthetic-only and not clinical
+evidence. Optional local ChromaDB retrieval supports document exploration.
 
 ### [English–Amharic NMT](https://github.com/Fiyametarose/English-Amharic-NMT)
 
-**My contribution:** created a reproducible fine-tuning scaffold using the
-Amharic `>>amh<<` prefix, deterministic source-grouped splits, validation
-checkpoint selection, and held-out SacreBLEU evaluation. The original corpus
-and unverified BLEU claims are not published.
+I explored an English-to-Amharic sequence-to-sequence experiment using
+Helsinki-NLP's Marian model and its `>>amh<<` target prefix. The published
+scaffold specifies deterministic source-grouped train/validation/test splits,
+validation-loss checkpoint selection, and held-out SacreBLEU evaluation. The
+referenced corpus is unavailable and its license could not be verified, so no
+corpus, trained weights, or BLEU score is claimed.
 
 ### [Voice Intent Assistant](https://github.com/Fiyametarose/Voice-Intent-Assistant)
 
-**My contribution:** published a source-only local inference flow that reads
-class labels from model configuration, uses a local response map, and requires
-explicit consent before sending microphone audio to Google's speech service.
-The model and dataset are excluded.
+During my internship at **Zemen Bazar**, I developed a voice-intent assistant
+that connects speech input, a Hugging Face sequence classifier, intent-to-
+response lookup, and text-to-speech. The public source uses model-configured
+class labels and a local response map; microphone transcription is an explicit
+opt-in because it sends audio to Google's speech service. No confidential
+internship information, model weights, or dataset are included.
 
-## Research acknowledgment
+## FarmBuddy research collaboration
 
-My collaborative research contribution to FarmBuddy was acknowledged in the
-ACM ICDA 2025 paper
-[*Quantifying Climate Change Effects on Crop Yield Using Machine Learning: A
-Case Study with FarmBuddy*](https://doi.org/10.1145/3772726.3772853). This is
-an acknowledgment credit, not a claim of paper authorship.
+My collaborative contribution to FarmBuddy was acknowledged in the ACM ICDA
+2025 paper [*Quantifying Climate Change Effects on Crop Yield Using Machine
+Learning: A Case Study with FarmBuddy*](https://doi.org/10.1145/3772726.3772853).
+This is acknowledgment credit, not a claim of paper authorship. The original
+[FarmBuddy repository](https://github.com/yanetniguse/agristreamlit) describes
+crop recommendation from soil and environmental inputs; the cited paper
+concerns climate-aware crop-yield prediction, a separate task. Its README
+describes OLS, Random Forest and XGBoost models, climate-feature engineering,
+and RMSE/MAE/R² evaluation. No numerical yield result is claimed here.
+
+Crop recommendation is a multiclass classification task; crop-yield
+prediction is a distinct regression task. Neither result should be confused
+with FarmSra's crop-disease image-classification metadata above.
 
 ## Portfolio
 
