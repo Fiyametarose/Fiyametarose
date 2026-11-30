@@ -134,6 +134,20 @@ image uploads, application integration, and testing.
 An earlier HTML, CSS, and JavaScript project featuring recipe pages,
 responsive navigation, and chatbot integration.
 
+### [Mood Journal for Android](https://github.com/Fiyametarose/Mood-Journal-Android) — Android application
+
+A native mood-tracking and journaling app with drafts, search, date/mood
+filters, editing, and deletion. Entries use local Room storage; Android backup
+and device transfer are disabled. **Technology:** Java, Android SDK, AndroidX,
+Room, and Gradle.
+
+### [ShopHub](https://github.com/Fiyametarose/ShopHub) — multi-vendor e-commerce demo
+
+A Django academic project with product search, buyer carts, checkout and refund
+requests, and seller product, stock, and order tools. **Technology:** Python,
+Django, SQLite for local development, PostgreSQL configuration, Stripe test
+mode, and pytest. Synthetic data only; no live deployment or real transactions.
+
 ### [WordPress QA Testing](https://github.com/Fiyametarose/WordPress-QA-Testing) — collaborative case study
 
 An April 2025 SWE3050 report documents 13 WordPress QA test cases using
