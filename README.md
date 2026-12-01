@@ -95,6 +95,28 @@ class labels and a local response map; microphone transcription is an explicit
 opt-in because it sends audio to Google's speech service. No confidential
 internship information, model weights, or dataset are included.
 
+### [Concrete Strength Prediction](https://github.com/Fiyametarose/Concrete-Strength-Prediction)
+
+I compared Ridge and KNN regression for concrete compressive-strength
+prediction using the UCI Concrete Compressive Strength dataset (1,030
+observations, CC BY 4.0). Standardization and hyperparameter selection use
+training-fold-only preprocessing and 5-fold cross-validation. The reproduced
+KNN result selected 7 neighbors with distance weighting and distance metric
+`p=2`; it achieved RMSE 7.60 MPa, MAE 5.69 MPa, and R2 0.776 on the held-out
+20% test set. These values supersede assignment-era results for the corrected
+pipeline and do not claim a field-validated material model.
+
+### [Medical Appointment No-Show Prediction](https://github.com/Fiyametarose/Medical-Appointment-NoShow-Prediction)
+
+I rebuilt the final appointment no-show classification experiment with a
+patient-grouped holdout, fold-safe encoding and scaling, SMOTE inside training
+folds, KNN tuning, and threshold selection using training-only out-of-fold
+probabilities. The Kaggle dataset is licensed CC BY-NC-SA 4.0 and raw
+patient/appointment identifiers are not published. On the held-out patient
+group, KNN reached 0.542 accuracy, 0.260 precision, 0.689 recall, 0.377 F1,
+0.597 balanced accuracy, and 0.277 PR-AUC; the majority baseline had 0.799
+accuracy and 0.201 PR-AUC. These results are not clinically validated.
+
 ### FarmBuddy research collaboration
 
 My collaborative contribution to FarmBuddy was acknowledged in the ACM ICDA
