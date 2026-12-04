@@ -2,8 +2,6 @@
 
 # Fiyori Zemicheal Teklu
 
-<img src="assets/fiyori-zemicheal-teklu.jpg" alt="Portrait of Fiyori Zemicheal Teklu" width="144">
-
 I'm a software engineering student interested in applied machine learning, responsible AI, and research. My projects explore health and agriculture decision support and English–Amharic language technology.
 
 [Portfolio](https://fiyametarose.github.io/portfolio/) · [GitHub](https://github.com/Fiyametarose)
