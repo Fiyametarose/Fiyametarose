@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 154" width="900" height="154" role="img" aria-labelledby="title">
+  <title id="title">Software systems and applied research</title>
+  <defs><clipPath id="frame"><rect width="900" height="154" rx="8"/></clipPath></defs>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="154" fill="#152B32"/>
+    <path d="M755 0h145v154H645z" fill="#203B3D"/>
+    <path d="M832 0h68v154H727z" fill="#9BCBB4"/>
+    <path d="M744 0 632 154m175-154L695 154" fill="none" stroke="#9BCBB4" stroke-width="2"/>
+    <path d="M33 30h52" stroke="#9BCBB4" stroke-width="4"/>
+    <g font-family="Georgia, serif" font-size="43" fill="#F8F7F4">
+      <text x="32" y="77">Software systems</text>
+      <text x="32" y="126">Applied research</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="899" height="153" rx="8" fill="none" stroke="#416066"/>
+</svg>

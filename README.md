@@ -1,139 +1,74 @@
-![Fiyori Zemicheal Teklu | Software Engineering and Applied Machine Learning](assets/profile-banner.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-editorial-dark.svg">
+  <img alt="Software systems and applied research" src="assets/profile-editorial-light.svg">
+</picture>
 
 # Fiyori Zemicheal Teklu
 
-I'm a software engineering student interested in applied machine learning, responsible AI, and research. My projects explore health and agriculture decision support and English–Amharic language technology.
+I study software engineering at USIU–Africa and build web applications, APIs, and applied machine learning prototypes. My research interests are responsible AI for health and agriculture and low-resource English–Amharic language technology.
 
-[Portfolio](https://fiyametarose.github.io/portfolio/) · [GitHub](https://github.com/Fiyametarose)
+[Portfolio](https://fiyametarose.github.io/portfolio/)
 
-## Research interests
-
-- Applied machine learning for health and agriculture
-- Low-resource NLP and machine translation
-- Explainability, data governance, and responsible AI evaluation
-
-## Featured AI and research projects
+## Selected projects
 
 ### [FarmSra AI](https://github.com/Fiyametarose/FarmSra-AI)
 
-A Django research prototype for crop-health decision support that combines crop-leaf image assessment, case history, weather context, and multilingual guidance. It uses MobileNetV2 classifiers with Keras. The repository details the model-export metrics and their evaluation limits.
+My capstone is a Django crop-health prototype that connects leaf-image assessment, case history, local weather, and multilingual guidance. I integrated crop-specific MobileNetV2/Keras classifiers and a farmer-authorized consultation workflow. The [model notes](https://github.com/Fiyametarose/FarmSra-AI#readme) describe export metadata and the limits of the evaluation. [Portfolio case study](https://fiyametarose.github.io/portfolio/work/farmsra-ai/)
+
+### [Rose & Roots Restaurant](https://github.com/Fiyametarose/rose-roots-restaurant)
+
+I collaborated on a restaurant management and self-ordering system that connects JavaFX clients to Spring Boot APIs and PostgreSQL. The repository documents the team's development phases, tests, and [interface screenshots](https://github.com/Fiyametarose/rose-roots-restaurant/tree/main/docs). [Portfolio case study](https://fiyametarose.github.io/portfolio/work/rose-and-roots/)
 
 ### [MotherCare AI](https://github.com/Fiyametarose/MotherCare-AI)
 
-A research prototype for exploring maternal vital-sign risk tiers using engineered features, XGBoost or Random Forest, and SHAP where available. The [evaluation report](https://github.com/Fiyametarose/MotherCare-AI/tree/main/docs) describes synthetic-data results and the limits of clinical interpretation.
+I developed a maternal-vitals research prototype with engineered features, tree-based classification, and SHAP where available. Its [synthetic evaluation](https://github.com/Fiyametarose/MotherCare-AI/blob/main/docs/synthetic_evaluation.json) measures recovery of generated risk rules and provides no clinical validation. [Portfolio case study](https://fiyametarose.github.io/portfolio/work/mothercare-ai/)
 
 ### [SENTINEL](https://github.com/Fiyametarose/SENTINEL-Outbreak-Prediction)
 
-A county-oriented disease surveillance prototype combining symptom classification, monthly forecasts, rule-based outbreak alerts, and resource planning. It uses FastAPI and PostgreSQL with SQLAlchemy and an optional Prophet forecasting path. The public repo documents missing source data and model artifacts.
+I developed and tested a FastAPI surveillance prototype that connects symptom classification, monthly forecasts, and illustrative outbreak alerts. The public repository omits source data and model artifacts, so predictive performance remains unverified. [Portfolio case study](https://fiyametarose.github.io/portfolio/work/sentinel/)
 
 ### [English–Amharic NMT](https://github.com/Fiyametarose/English-Amharic-NMT)
 
-An experiment scaffold for low-resource machine translation with Marian, Hugging Face Transformers, source-grouped splits, and SacreBLEU evaluation. The [dataset notes](https://github.com/Fiyametarose/English-Amharic-NMT/tree/main/datasets) document the HornMT corpus and attribution. Training results are pending.
+I built a reproducible experiment scaffold around Marian, source-grouped splits, and SacreBLEU evaluation. The repository provides [HornMT dataset attribution](https://github.com/Fiyametarose/English-Amharic-NMT/tree/main/datasets) under CC BY 4.0 and reports no training score. [Portfolio case study](https://fiyametarose.github.io/portfolio/work/english-amharic-nmt/)
 
-## Selected software engineering projects
+### [ShopHub](https://github.com/Fiyametarose/ShopHub)
 
-### [Rose & Roots Restaurant](https://github.com/Fiyametarose/rose-roots-restaurant) — collaborative, under development
+I built and tested a Django academic marketplace for buyers and sellers, including carts, order workflows, and inventory. The demo uses synthetic records and Stripe test mode.
 
-A restaurant management and self-ordering system built collaboratively.
-**Technology:** Java 21, JavaFX, Spring Boot, PostgreSQL, REST APIs, Gradle,
-and Flyway. The project is currently under development.
+## Research interests
 
-### [USIU Lost and Found](https://github.com/Mkara-21/Usiu_LostAndFoundWebsite) — collaborative campus application
-
-A Flask and SQLite campus lost-and-found system. My contributions, merged in
-[PR #12](https://github.com/Mkara-21/Usiu_LostAndFoundWebsite/pull/12),
-include item reporting and search, ownership claims, authentication, safe
-image uploads, application integration, and testing.
-
-### [Recipe Website](https://github.com/Fiyametarose/recipie_project) — earlier frontend project
-
-An earlier HTML, CSS, and JavaScript project featuring recipe pages,
-responsive navigation, and chatbot integration.
-
-### [Mood Journal for Android](https://github.com/Fiyametarose/Mood-Journal-Android) — Android application
-
-A native mood-tracking and journaling app with drafts, search, date/mood
-filters, editing, and deletion. Entries use local Room storage; Android backup
-and device transfer are disabled. **Technology:** Java, Android SDK, AndroidX,
-Room, and Gradle. [Download the unsigned debug APK](https://github.com/Fiyametarose/Mood-Journal-Android/releases/download/v1.0.0-debug/app-debug.apk)
-(development build only; not a signed production release).
-
-### [ShopHub](https://github.com/Fiyametarose/ShopHub) — multi-vendor e-commerce demo
-
-A Django academic project with product search, buyer carts, checkout and refund
-requests, and seller product, stock, and order tools. **Technology:** Python,
-Django, SQLite for local development, PostgreSQL configuration, Stripe test
-mode, and pytest. Synthetic data only; no live deployment or real transactions.
-
-### [WordPress QA Testing](https://github.com/Fiyametarose/WordPress-QA-Testing) — collaborative case study
-
-An April 2025 SWE3050 report documents 13 WordPress QA test cases using
-Selenium/Python, PHPUnit/PHP, Docker/MySQL, WPScan, and manual responsive and
-cross-browser checks. The original scripts and runnable environment were not
-recovered, and the report's results are inconsistent and unreproduced.
-Security observations are unverified, not confirmed vulnerabilities;
-collaborator names are omitted from the public copy.
-
-## Additional machine learning projects
-
-### [Voice Intent Assistant](https://github.com/Fiyametarose/Voice-Intent-Assistant)
-
-During my internship at **Zemen Bazar**, I developed a voice-intent assistant
-that connects speech input, a Hugging Face sequence classifier, intent-to-
-response lookup, and text-to-speech. The public source uses model-configured
-class labels and a local response map; microphone transcription is an explicit
-opt-in because it sends audio to Google's speech service. No confidential
-internship information, model weights, or dataset are included.
-
-### [Concrete Strength Prediction](https://github.com/Fiyametarose/Concrete-Strength-Prediction)
-
-I compared Ridge and KNN regression for concrete compressive-strength
-prediction using the UCI Concrete Compressive Strength dataset (1,030
-observations, CC BY 4.0). Standardization and hyperparameter selection use
-training-fold-only preprocessing and 5-fold cross-validation. The reproduced
-KNN result selected 7 neighbors with distance weighting and distance metric
-`p=2`; it achieved RMSE 7.60 MPa, MAE 5.69 MPa, and R2 0.776 on the held-out
-20% test set. These values supersede assignment-era results for the corrected
-pipeline and do not claim a field-validated material model.
-
-### [Medical Appointment No-Show Prediction](https://github.com/Fiyametarose/Medical-Appointment-NoShow-Prediction)
-
-I rebuilt the final appointment no-show classification experiment with a
-patient-grouped holdout, fold-safe encoding and scaling, SMOTE inside training
-folds, KNN tuning, and threshold selection using training-only out-of-fold
-probabilities. The Kaggle dataset is licensed CC BY-NC-SA 4.0 and raw
-patient/appointment identifiers are not published. On the held-out patient
-group, KNN reached 0.542 accuracy, 0.260 precision, 0.689 recall, 0.377 F1,
-0.597 balanced accuracy, and 0.277 PR-AUC; the majority baseline had 0.799
-accuracy and 0.201 PR-AUC. These results are not clinically validated.
+- Responsible evaluation and explainability for decision-support systems
+- Applied machine learning for agriculture and public health
+- Low-resource translation and English–Amharic NLP
 
 ## Research collaboration
 
-### FarmBuddy research collaboration
+My contribution to FarmBuddy was acknowledged in the ACM ICDA 2025 paper [*Quantifying Climate Change Effects on Crop Yield Using Machine Learning: A Case Study with FarmBuddy*](https://doi.org/10.1145/3772726.3772853). The paper covers crop-yield prediction. [FarmBuddy](https://github.com/yanetniguse/agristreamlit) and its earlier AgriGenius implementation are related crop-recommendation work.
 
-My collaborative contribution to FarmBuddy was acknowledged in the ACM ICDA
-2025 paper [*Quantifying Climate Change Effects on Crop Yield Using Machine
-Learning: A Case Study with FarmBuddy*](https://doi.org/10.1145/3772726.3772853).
-This is acknowledgment credit, not a claim of paper authorship. The original
-[FarmBuddy repository](https://github.com/yanetniguse/agristreamlit) describes
-crop recommendation from soil and environmental inputs. The earlier
-[AgriGenius implementation](https://github.com/yanetniguse/AgriGenius_org) is
-a related implementation of the same collaboration, not a separate
-independent project. The cited paper concerns climate-aware crop-yield
-prediction, a separate task. Its README describes OLS, Random Forest and
-XGBoost models, climate-feature engineering, and RMSE/MAE/R² evaluation. No
-numerical yield result is claimed here.
+## Experience
 
-Crop recommendation is a multiclass classification task; crop-yield
-prediction is a distinct regression task. Neither result should be confused
-with FarmSra's crop-disease image-classification metadata above.
+**Zemen Bazar internship.** I developed a [voice intent assistant](https://github.com/Fiyametarose/Voice-Intent-Assistant) connecting speech input, a Hugging Face classifier, local response mapping, and text-to-speech. Microphone transcription is opt-in because it uses Google's speech service.
+
+## Additional projects
+
+| Project | Scope and tools |
+| --- | --- |
+| [Medical Appointment No-Show Prediction](https://github.com/Fiyametarose/Medical-Appointment-NoShow-Prediction) | Patient-grouped evaluation with scikit-learn and fold-only resampling |
+| [Concrete Strength Prediction](https://github.com/Fiyametarose/Concrete-Strength-Prediction) | Ridge and KNN regression with reproducible held-out metrics |
+| [Voice Intent Assistant](#experience) | Speech and intent classification with Python and Transformers |
+| [USIU Lost and Found](https://github.com/Mkara-21/Usiu_LostAndFoundWebsite) | Flask and SQLite campus application. [My merged contributions](https://github.com/Mkara-21/Usiu_LostAndFoundWebsite/pull/12) |
+| [Mood Journal for Android](https://github.com/Fiyametarose/Mood-Journal-Android) | Java and Room journaling app. [Debug-signed APK](https://github.com/Fiyametarose/Mood-Journal-Android/releases/tag/v1.0.0-debug) |
+| [Recipe Website](https://github.com/Fiyametarose/recipie_project) | Responsive recipe frontend with HTML, CSS, and JavaScript |
+| [WordPress QA Testing](https://github.com/Fiyametarose/WordPress-QA-Testing) | Collaborative QA report. The original scripts and environment were unavailable for reproduction. |
 
 ## Technical expertise
 
-- **Languages and web** · Python, SQL, Java, HTML, CSS, JavaScript
-- **APIs and data** · FastAPI, Django, PostgreSQL, SQLAlchemy
-- **Machine learning and NLP** · PyTorch, Hugging Face Transformers, scikit-learn, XGBoost, TensorFlow/Keras, SHAP
-- **Evaluation and tooling** · pandas, NumPy, ChromaDB, pytest, GitHub Actions
+- **Languages** · Python, Java, JavaScript, SQL
+- **Web, desktop, and mobile** · HTML, CSS, JavaFX, Android SDK
+- **Backend and APIs** · Django, FastAPI, Flask, Spring Boot, REST
+- **Machine learning and NLP** · PyTorch, TensorFlow/Keras, scikit-learn, XGBoost, Hugging Face Transformers, SHAP, MobileNetV2
+- **Data and retrieval** · PostgreSQL, SQLite, SQLAlchemy, Room, ChromaDB
+- **Engineering and testing** · Git, GitHub Actions, Docker, Gradle, Flyway, pytest, JUnit
 
 ## Education
 
