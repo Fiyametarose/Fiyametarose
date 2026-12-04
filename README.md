@@ -1,7 +1,6 @@
 # Fiyori Zemicheal Teklu
 
 **BSc Software Engineering** · United States International University–Africa
-**Mastercard Foundation Scholar**
 
 I am interested in responsible applied machine learning for public health and
 agriculture, low-resource natural-language processing (including
