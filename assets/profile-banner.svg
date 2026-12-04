@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="title">
+  <title id="title">Fiyori Zemicheal Teklu, software engineering and applied machine learning</title>
+  <rect width="960" height="260" rx="18" fill="#0B1324"/>
+  <rect x="1" y="1" width="958" height="258" rx="17" fill="none" stroke="#303D4F"/>
+  <path d="M700 46 801 91 894 45 922 137 856 209 744 193 801 91 856 209 M700 46 744 193 922 137 801 91" fill="none" stroke="#303D4F" stroke-width="2"/>
+  <g fill="#14243B" stroke="#2DD4BF" stroke-width="2">
+    <circle cx="700" cy="46" r="5"/><circle cx="801" cy="91" r="8"/>
+    <circle cx="894" cy="45" r="5"/><circle cx="922" cy="137" r="5"/>
+    <circle cx="856" cy="209" r="7"/><circle cx="744" cy="193" r="5"/>
+  </g>
+  <g font-family="system-ui, Segoe UI, sans-serif">
+    <text x="42" y="66" fill="#2DD4BF" font-size="23">Applied AI and Intelligent Systems</text>
+    <text x="42" y="125" fill="#F1F5F9" font-size="49" font-weight="700">Fiyori Zemicheal Teklu</text>
+    <text x="42" y="171" fill="#F1F5F9" font-size="26">Software Engineering &#183; Applied Machine Learning</text>
+    <text x="42" y="211" fill="#94A3B8" font-size="23">USIU-Africa</text>
+  </g>
+</svg>
